@@ -1,0 +1,5 @@
+{
+  "name": "FarmIQ Crop Planner",
+  "description": "An advanced farming management and analysis tool that helps farmers plan crops, calculate seed requirements, analyze water availability, and project profit/loss based on seasonal data and daily labor hours.",
+  "requestFramePermissions": []
+}
